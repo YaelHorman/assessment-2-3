@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+    <title>Icon Template Square</title>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.0/buzz.min.js"></script>
+        
+        <style>
+            .row{
+                width:720px;
+                margin: 10px auto 10px auto ;
+            }
+            .image-container {
+                display: table-cell;
+                vertical-align: middle;
+                padding:20px;
+            }
+        </style>
+    </head> <body style="background-color: rgb(238, 238, 238);"></body>
+
+    <body>
+
+        <div class="row">
+            <div class="image-container"><img id="img1" src="/Users/yaelhorman/Desktop/MyWebsite/img/1.png" height="150" width="200"
+                    onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/12.png';"
+                    onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/1.png';"/></div>
+            <div class="image-container"><img id="img2" src="/Users/yaelhorman/Desktop/MyWebsite/img/2.png" height="200" width="200" 
+                    onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/22.png';"
+                     onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/2.png';" /></div>
+            <div class="image-container"><img id="img3" src="/Users/yaelhorman/Desktop/MyWebsite/img/3.png" height="200" width="200" 
+                    onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/32.png';"
+                    onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/3.png';" 
+                    
+
+        
+                /></div>
+        </div>
+
+        <div class="row">
+            <div class="image-container"><img id="img4" src="/Users/yaelhorman/Desktop/MyWebsite/img/4.png" height="200" width="200"
+                 onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/42.png';"
+                 onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/4.png';"/></div>
+            <div class="image-container"><img id="img5" src="/Users/yaelhorman/Desktop/MyWebsite/img/5.png" height="200" width="200" 
+                 onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/52.png';"
+                 onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/5.png';"/></div>
+            <div class="image-container"><img id="img6" src="/Users/yaelhorman/Desktop/MyWebsite/img/6.png" height="200" width="143" 
+                 onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/62.png';"
+                 onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/6.png';"/></div>
+            </div>
+
+        <div class="row">
+            <div class="image-container"><img id="img7" src="/Users/yaelhorman/Desktop/MyWebsite/img/7.png" height="200" width="200" 
+                 onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/72.png';"
+                 onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/7.png';"/></div>
+            <div class="image-container"><img id="img8" src="/Users/yaelhorman/Desktop/MyWebsite/img/8.png" height="200" width="200" 
+                 onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/82.png';"
+                 onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/8.png';"/></div>
+            <div class="image-container"><img id="img9" src="/Users/yaelhorman/Desktop/MyWebsite/img/9.png" height="200" width="200" 
+                 onmouseover= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/92.png';"
+                 onmouseout= "this.src='/Users/yaelhorman/Desktop/MyWebsite/img/9.png';"/></div>
+        </div>
+        
+        <script>
+            var sound1 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/1 dizi.mp3");
+            var sound2 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/2bogujia.mp3");
+            var sound3 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/3study.mp3");
+            var sound4 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/4ding.mp3");
+            var sound5 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/5 map.mp3");
+            var sound6 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/6 pipa.mp3");
+            var sound7 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/7 market.mp3");
+            var sound8 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/8dao.mp3");
+            var sound9 = new buzz.sound("/Users/yaelhorman/Desktop/MyWebsite/sound/9 war.mp3");
+     
+            window.onload = function() {
+                document.getElementById('img1').addEventListener('click', function () {sound1.play(); });  
+                document.getElementById('img2').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('img3').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('img4').addEventListener('click', function () {sound4.play(); });
+                document.getElementById('img5').addEventListener('click', function () {sound5.play(); }); 
+                document.getElementById('img6').addEventListener('click', function () {sound6.play(); }); 
+                document.getElementById('img7').addEventListener('click', function () {sound7.play(); }); 
+                document.getElementById('img8').addEventListener('click', function () {sound8.play(); }); 
+                document.getElementById('img9').addEventListener('click', function () {sound9.play(); });
+            }  
+        </script>   
+        
+    </body>
+    
+</html>
